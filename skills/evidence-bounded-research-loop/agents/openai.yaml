@@ -1,0 +1,7 @@
+name: evidence-bounded-research-loop
+interface:
+  display_name: "Evidence-Bounded Research Loop"
+  short_description: "Investigate scientific questions with reproducible checks"
+  default_prompt: "Use $evidence-bounded-research-loop to investigate the question, record the decisive evidence, and report the supported conclusion and its limits."
+policy:
+  allow_implicit_invocation: true

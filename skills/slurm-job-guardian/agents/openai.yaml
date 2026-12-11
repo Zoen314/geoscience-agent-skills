@@ -1,0 +1,8 @@
+name: slurm-job-guardian
+interface:
+  display_name: "Slurm Job Guardian"
+  short_description: "Track Slurm job progress, recovery, and completion"
+  default_prompt: "Use $slurm-job-guardian to monitor this Slurm job every two hours and report its terminal outcome."
+
+policy:
+  allow_implicit_invocation: true

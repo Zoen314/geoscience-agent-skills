@@ -1,0 +1,63 @@
+schema_version: soap-pca-fps-config-v1
+
+input:
+  species: auto
+  periodic: auto
+  wrap_copy: true
+  ase_format: null
+
+soap:
+  implementation: dscribe
+  r_cut_A: 6.0
+  n_max: 8
+  l_max: 6
+  sigma_A: 0.3
+  rbf: gto
+  compression:
+    mode: "off"
+  dtype: float32
+  normalize_L2: true
+  symmetric_term_weighting: canonical_sqrt2
+  kernel_exponent: 1
+
+pca:
+  enabled: true
+  dimensions: 128
+  fit_sample_cap: 25000
+  random_state: 20260808
+  n_oversamples: 32
+  iterated_power: 4
+  power_iteration_normalizer: QR
+  whiten: false
+  post_projection_normalize: false
+  fallback_mode: exact
+
+selection:
+  budget: 1000
+  local_fraction: 0.8
+  protected_fraction: 0.5
+  element_weights: {}
+  coverage_floor:
+    group_by: []
+    representatives_per_group: 1
+    numeric_fields: []
+
+fps:
+  algorithm: farthest_first
+  distance: euclidean
+  deterministic_start: centroid_nearest
+  tie_breaker: stable_key
+  block_rows: 4096
+
+runtime:
+  n_jobs: auto
+  max_n_jobs: 32
+  soap_batch_size: 64
+
+limits:
+  max_raw_feature_count: 200000
+  max_estimated_cache_gib: 8.0
+
+publication:
+  overwrite: false
+  start_downstream: false

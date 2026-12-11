@@ -1,0 +1,5 @@
+name: lammps-npt-avgbox-nvt-prep
+interface:
+  display_name: "LAMMPS NPT Volume Report"
+  short_description: "Estimate a cubic NVT box length from an NPT thermo log"
+  default_prompt: "Use $lammps-npt-avgbox-nvt-prep to summarize the equilibrated NPT volume, its fluctuations, and the corresponding cubic box length."

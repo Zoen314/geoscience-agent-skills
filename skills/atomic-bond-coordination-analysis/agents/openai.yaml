@@ -1,0 +1,5 @@
+name: atomic-bond-coordination-analysis
+interface:
+  display_name: "Atomic Bond and Coordination Analysis"
+  short_description: "Measure phosphorus coordination and oxygen bridges."
+  default_prompt: "Use $atomic-bond-coordination-analysis to identify shared oxygen atoms and report phosphorus coordination in this structure or trajectory."

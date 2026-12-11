@@ -1,0 +1,25 @@
+name: Repository checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install test dependencies
+        run: python -m pip install pytest pyyaml markdown-it-py pillow matplotlib -r skills/select-structures-soap-pca-fps/assets/requirements.txt
+      - name: Test catalog and skills
+        run: python -m pytest -q tests skills
+      - name: Check privacy and artifacts
+        run: python scripts/check_privacy.py

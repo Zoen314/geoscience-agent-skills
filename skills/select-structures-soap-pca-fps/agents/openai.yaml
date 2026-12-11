@@ -1,0 +1,5 @@
+name: select-structures-soap-pca-fps
+interface:
+  display_name: "SOAP, PCA and FPS Structure Selection"
+  short_description: "Select diverse atomistic frames with traceable ranks"
+  default_prompt: "Use $select-structures-soap-pca-fps to select a reproducible, structurally diverse subset of this candidate pool."

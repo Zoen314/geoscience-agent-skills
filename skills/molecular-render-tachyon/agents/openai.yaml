@@ -1,0 +1,5 @@
+name: molecular-render-tachyon
+interface:
+  display_name: "Molecular Rendering with Tachyon"
+  short_description: "Render molecular coordinates with labeled core atoms"
+  default_prompt: "Use $molecular-render-tachyon to render this molecular structure with the semi-gloss ball-and-stick profile."

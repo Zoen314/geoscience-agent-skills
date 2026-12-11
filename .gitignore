@@ -1,0 +1,29 @@
+# Python bytecode, environments and packaging
+__pycache__/
+*.pyc
+*.py[co]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test and analysis caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
